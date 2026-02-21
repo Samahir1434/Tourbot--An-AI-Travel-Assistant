@@ -1,108 +1,116 @@
-# TourBot – AI Travel Booking Assistant 🤖✈️
+TourBot - Your AI Travel Assistant 🤖✈️
 
-TourBot is an **AI-powered travel assistant** that allows users to book train and flight tickets using **natural language conversations**.  
-Powered by **Google Gemini AI**, TourBot provides an interactive chat-based interface for seamless travel planning and booking.
+TourBot is an intelligent travel booking assistant powered by Google's Gemini AI. It provides a conversational interface for users to book travel tickets seamlessly through natural language interaction.
 
-This project demonstrates real-world usage of **AI integration, backend APIs, authentication, and database management**.
+Key Features 🌟
 
----
+- AI-Powered Chat Interface: Engage with Kai, your personal AI travel assistant
+- Smart Ticket Booking: Automatically handles train and flight bookings based on user preferences
+- Intelligent Route Planning: Suggests appropriate travel modes based on destinations (domestic/international)
+- Real-time Ticket Management: View, track, and cancel bookings through a user-friendly interface
+- Secure Authentication: Firebase-based user authentication and data management
+- Responsive Design: Beautiful, mobile-friendly interface with TailwindCSS
 
-## 🚀 Features
-
-- 🤖 AI-powered conversational chat interface
-- 🎫 Smart ticket booking for trains and flights
-- 🌍 Automatic travel mode suggestion (domestic / international)
-- 🔐 Secure user authentication using Firebase
-- 📊 Real-time ticket management (view & cancel bookings)
-- 📱 Responsive and user-friendly UI
-- ⚡ Fast backend powered by Node.js and Express
-
----
-
-## 🛠️ Technologies Used
-
-### Frontend
-- HTML5
-- CSS3
-- JavaScript (ES6+)
-- Tailwind CSS
-- Font Awesome
-- Firebase Client SDK
-
-### Backend
-- Node.js
-- Express.js
-- Google Gemini AI API
-- Firebase Admin SDK
-
-### Database & Authentication
-- Firebase Authentication
-- Cloud Firestore
-
----
-
-## 📂 Project Structure
-
+Folder Structure 📁
 
 TourBot/
 ├── public/
-│ ├── index.html # Main UI
-│ ├── script.js # Frontend logic & Firebase integration
-│ └── style.css # Styling and animations
-├── server.js # Express server & Gemini AI logic
-├── package.json # Dependencies and scripts
-├── .env # Environment variables
-├── .gitignore # Ignored files
-└── README.md # Project documentation
+│   ├── index.html      # Main HTML file with UI components
+│   ├── script.js       # Client-side JavaScript with Firebase integration
+│   └── style.css       # Custom styling and animations
+├── server.js           # Express server with Gemini AI integration
+├── package.json        # Project dependencies and scripts
+└── serviceAccountKey.json  # Firebase service account credentials
 
+Installation and Setup 🚀
+
+1. Clone the repository:
+
+git clone https://github.com/HarshBotre/TourBot.git
+cd TourBot
+
+2. Install dependencies:
+
+npm install
+
+3. Set up environment variables:
+Create a .env file in the root directory with:
+env
+GEMINI_API_KEY=your_gemini_api_key
+PORT=3000
+
+4. Configure Firebase:
+   - Create a Firebase project
+   - Download your `serviceAccountKey.json`
+   - Update Firebase config in `script.js`
+
+5. Start the server:
+bash
+npm start
+
+
+Usage 💡
+
+1. Open `http://localhost:3000` in your browser
+2. Sign up or log in to your account
+3. Start chatting with Kai to book your travel
+4. View your bookings in the "My Account" section
+
+API Endpoints 🔌
+
+POST /api/chat
+- Purpose: Handle chat interactions with the AI
+- Request Body:
+  json
+  {
+    "userId": "string",
+    "messages": [
+      {
+        "role": "user|model",
+        "parts": [{"text": "string"}]
+      }
+    ]
+  }
+  
+- Response: AI-generated response or ticket booking confirmation
+
+Technologies Used 🛠️
+
+Frontend:
+  - HTML5, CSS3, JavaScript (ES6+)
+  - TailwindCSS for styling
+  - FontAwesome for icons
+  - Firebase Client SDK
+
+Backend:
+  - Node.js
+  - Express.js
+  - Google Gemini AI API
+  - Firebase Admin SDK
+
+Database & Authentication:
+  - Firebase Authentication
+  - Cloud Firestore
+
+Environment Variables 🔐
+
+| Variable       | Description                 |
+|----------------|-----------------------------|
+| GEMINI_API_KEY | Google Gemini AI API Key    |
+| PORT           | Server port (default: 3000) |
+
+Contributing 🤝
+
+1. Fork the repository
+2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
+3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
+4. Push to the branch (`git push origin feature/AmazingFeature`)
+5. Open a Pull Request
+
+License 📝
+
+This project is licensed under the ISC License - see the [LICENSE](LICENSE) file for details.
 
 ---
 
-## ⚙️ Installation & Setup
-
-### 1️⃣ Clone the repository
-```bash
-git clone https://github.com/YOUR_USERNAME/TourBot.git
-cd TourBot
-2️⃣ Install dependencies
-npm install
-3️⃣ Environment Variables
-
-Create a .env file in the root directory:
-
-GEMINI_API_KEY=your_gemini_api_key
-PORT=3000
-4️⃣ Firebase Setup
-
-Create a Firebase project
-
-Enable Authentication and Firestore
-
-Download serviceAccountKey.json
-
-Place it in the root directory
-
-Configure Firebase credentials in the project
-
-5️⃣ Start the server
-npm start
-
-Open your browser and visit:
-
-http://localhost:3000
-💡 Usage
-
-Open the application in your browser
-
-Sign up or log in
-
-Start chatting with the AI assistant
-
-Book train or flight tickets using natural language
-
-View and manage bookings from your account
-
-🔐 Environment Variables
-Variable	Description
-GEMINI_API_KEY	Google Gemini AI API key
-PORT	Server port (default: 3000)
+Made with ❤️ by Harsh Botre
